@@ -81,7 +81,7 @@ fbq('track','PageView');
 <li>📊 Gerir o que começaste, para não ficares só no arranque.</li>
 </ul>
 <h2>🎁 Bónus para quem compra</h2>
-<p>Depois da compra, encontras o <strong>link da oferta na última página do ebook</strong> e <strong>recebes a oferta de graça</strong>, sem pagar mais nada além dos 359 MT do manual. Lá tens um site com aulas sobre como fazer mola com ferramentas digitais. Aprendes ao teu ritmo, na boa.</p>
+<p>Depois da compra, encontras o <strong>link da oferta na última página do ebook facil e simplesde acessar</strong> e <strong>recebes a oferta de graça</strong>, sem pagar mais nada além dos 359 MT do manual. Lá tens um site com aulas sobre como fazer mola com ferramentas digitais. Aprendes ao teu ritmo, na boa.</p>
 </section>
 
 <section>
